@@ -1,0 +1,15 @@
+23010001    |  Andi Saputra          |  Teknik Informatika    |    2     | 3.45 
+23010002    |  Budi Santoso          |  Teknik Informatika    |    4     | 3.78 
+23010003    |  Citra Lestari         |  Sistem Informasi      |    6     | 3.92 
+23010004    |  Dewi Anggraini        |  Teknik Informatika    |    8     | 3.55 
+23010005    |  Eko Prasetyo          |  Sistem Informasi      |    2     | 3.21 
+23010006    |  Fajar Nugroho         |  Teknik Informatika    |    4     | 3.67 
+23010007    |  Gita Permata          |  Sistem Informasi      |    6     | 3.88 
+23010008    |  Hendra Wijaya         |  Teknik Informatika    |    8     | 2.95 
+23010009    |  Intan Maharani        |  Sistem Informasi      |    2     | 3.74 
+23010010    |  Joko Susilo           |  Teknik Informatika    |    4     | 3.12 
+23010011    |  Kartika Sari          |  Sistem Informasi      |    6     | 3.98 
+23010012    |  Lukman Hakim          |  Teknik Informatika    |    8     | 3.41 
+23010013    |  Maya Putri            |  Sistem Informasi      |    2     | 3.83 
+23010014    |  Nanda Saputra         |  Teknik Informatika    |    4     | 3.27 
+23010015    |  Rizky Ramadhan        |  Sistem Informasi      |    6     | 3.90 
